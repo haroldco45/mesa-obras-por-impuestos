@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-11-29T01:07:32.991Z",
+ "actualizado": "2026-11-29T09:16:05.030Z",
  "noticias": [
+  {
+   "titulo": "Obras por impuestos financiará proyectos de reconstrucción habitacional en Colombia",
+   "url": "https://www.msn.com/es-mx/noticias/otras/obras-por-impuestos-financiar%C3%A1-proyectos-de-reconstrucci%C3%B3n-habitacional-en-colombia/ar-AA2isSlJ",
+   "fecha": "2026-11-28T23:00:00.000Z",
+   "fuente": "NotiPress on MSN",
+   "resumen": "Empresarios y contribuyentes podrán destinar recursos a la construcción y reparación de viviendas en Risaralda, donde miles de inmuebles sufrieron daños ...",
+   "imagen": "http://www.bing.com/th?id=ONUT.V7z7TnXX4v7nSf19z2m1Mw&pid=News"
+  },
   {
    "titulo": "Minvivienda invita a empresarios de Risaralda a invertir en la reconstrucción a través de Obras por Impuestos",
    "url": "https://www.minvivienda.gov.co/sala-de-prensa/minvivienda-invita-empresarios-de-risaralda-invertir-en-la-reconstruccion-traves-de-obras-por-impuestos",
@@ -454,6 +462,14 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iLUdJT1F6V193ZzY1SGVETGM4NWtZY1MxRHFvWU9XRDM4Nlh4UEdBdk1GbWd2V1B2M2xya0hLYmxrMG1iM3gyU1lCTTdOZmp2YU5KYmJNbTk0MFhLeXlR?oc=5",
    "fecha": "2026-10-26T07:00:00.000Z",
    "fuente": "BC Noticias Manizales",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "'Obras por impuestos' viabilizan mejoras en colegios públicos para beneficiar a 1.101 estudiantes en el municipio de Florida, Valle",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOREVVSTZ1Vm5xYVhkVDFSNV9VRlhiRVU5dnNNUUhmbEpfaGJ1eVN2ZVFGNTU0R1ZKY0F2UENqMWVBTFp1REFDaW1FcndEVV8xQWZ3amxENjNXM21ZdnZHRXRjcnZhbTVmM3VYWDhXOGFqTTdXYmZHM1k2d3ZmSDQ3VF90ZWw3Z0lJcWlLUnpPczRkOHRuZXNMZmNWbWlSc092M05JVmNFcXd2QmdvbnRmOEI2YzhoTG92ZmNkTUFFTDlWSFZIckktdlVSaHNsS01FT2t6OGdkckE0XzVqX0xPcDhmQzBuR1M1YXNTbFM1ZjAxSDcxQ1ROT3JkbkI5YzhHQXkyblB30gGLAkFVX3lxTFBfNHlFTG5RWmNGRTdsNWFoZi1oWjVGQWJQSXhDcE8yRllrMGMwamV2di0tZVJ5a3gtTUlEMHF6RE9jVW9iMXN1RXdrcGQ4Wmw0bU1FZ1VHaG44d3VCUzAzMFlNaFlXV2tVSmhTVWI1eGhQb2FTczRPdFN2Qlc3OW1LQi1vbl8tdUUyV2JDanVMMVdZb3lScml0bjk2REhlMWRfdHExV3lLdXZpcTNKNE9TLU9LU3ZiaVV4d19DNUNMVWxsZUhtbmQzbko2akdGSnZ3eTVpY004dzJEakZRNXltbzE2M3dla3lGdC1uckZRbXRvaXk1dm5RdHBmdXo5NG5LNk91V1ZJOEtSZw?oc=5",
+   "fecha": "2026-10-24T07:00:00.000Z",
+   "fuente": "El Tiempo",
    "resumen": "",
    "imagen": null
   },
@@ -942,22 +958,6 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT096YlJOTkFFc0hkTWRoazZWR003cW90LTdmNXd0Y3E0WTVZS1ZXLUxZN3NITVhKRHpvcWJhRnl6V0pmLUdQVFFWZlFHSmkxcElCcFlSWmU1VFEzdm9iZUJmRkVKLTJCWFhrVml0bTFUZkpXbC1OMXBkS3ZiZV9WTjNSTzlBdURH?oc=5",
    "fecha": "2026-09-06T07:00:00.000Z",
    "fuente": "Canal N",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Hidroituango lidera Obras por Impuestos con inversión de $96.220 millones en 2026",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSHc0NjdESU1YQzJmdHFNLVItVmtJdFg0ejM1LWZzN1JWdjlfanpZT253N01XanRmdkhoMmtDblRMQi1DN05VS3JDQl9oQjFoYVlRZG83NGNob0U3clNpWHFiaEZhUHdoemE4OUpZTG96RE9Zd2hYeFFiWFRFUG9KbDVfT3VyOWZsYWV6dGs5dHMxZFFqVExzS0QtNVJiRmZoRElQTW5MaTlad1hIUzN4cWtvcFZ6UkxCbEE1aV9ESk0zdktONnVFQk9JTHk4ak1tTUpr0gHYAUFVX3lxTE0tcHlfMnE3N1dLZjh0cWlsMi1ZcXc5aGxWMm5ySGZGMDJYQ2lYdVJQRTFfUGdIWVVSUFhXZk5BeG9vZFY0YjZjZHZzcEJSTl9MVW1zUDlLVnF5TnJsdWI4RGEwNnVXY1AzMkNCQ1VBc2hXTFFtTWN1cHo4Sjg5QlVjQkhDajl0WklLVnQwWmd4bWJvQXF5RDZJM3U2MGlXcV9oZlM4RklPaTVuUUNrOHNvTnloYjd6TzJzWGE2WklnRkFkV2pmcklGaVFQLWRTcmJJNEVMS0VjeA?oc=5",
-   "fecha": "2026-09-04T07:00:00.000Z",
-   "fuente": "Revista Semana",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Gobierno aprueba uso de Obras por Impuestos para prevenir daños por El Niño",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnQtRUhqWHljUlp2am5rbVR1LWtwYmZDQVNNcU1teWd3ZkJXa1VRTUxLWE9xMmRQQUlEWnMxNkFYN3lZTm1kN0l6RWFLZ0pNWTYxdlQ1YWZuLTNfeHlYd212WFR6OXBHUVJnMU5aM01JZU9oQU9DRHNzNDVkeXdOUVJFWTlHS0FSdlNBaW1SNDhMN0ZmMlZmMnhWNnd0aGZzd0w0?oc=5",
-   "fecha": "2026-09-04T07:00:00.000Z",
-   "fuente": "Peru Construye",
    "resumen": "",
    "imagen": null
   }
