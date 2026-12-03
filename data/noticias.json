@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-02T11:10:34.676Z",
+ "actualizado": "2026-12-03T13:44:48.027Z",
  "noticias": [
+  {
+   "titulo": "San Martín: Hospital II-E de Juanjuí avanza mediante Obras por Impuestos",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObXMwVzUwdWpCRmNtNngyblh2VGlCUWNYYTFwMzJiSVUwZm1YenhXNHpIaFkzenUtV1dpb3Z5RWZBSDRvMlgtV2JzTVR4WDRwOW0tUzkyam1zWUs1ZHlQYXg3d1dtSGI1VnBONmRkQndXdU9Da1pXTk0xN1JTUE53azYxUGZNVmpnYm1RWjhNekpMdEN0VDRSVG5UWDRidm1wRFJiaDJJNjRBQk4xbzZB?oc=5",
+   "fecha": "2026-12-02T23:00:00.000Z",
+   "fuente": "Agencia Andina",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "Gobierno vincula a Red Pro con la reconstrucción y busca acelerar proyectos mediante Obras por Impuestos",
+   "url": "https://es-us.noticias.yahoo.com/gobierno-vincula-red-pro-reconstrucci%C3%B3n-162000789.html",
+   "fecha": "2026-12-02T21:11:34.000Z",
+   "fuente": "Valora Analitik",
+   "resumen": "",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/3f1b148203fe7beade4c630c48af977e5001276574a5877cc6433f103d55737c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fvalora_628%2F9907098abd68f67cc41b299ddbce3748.jpg_up.jpg"
+  },
+  {
+   "titulo": "Aprueban dictámenes sobre impuesto a la renta, obras por impuestos y responsabilidad fiscal",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWG9KVzVaWUNaSjV2VzFZQTJJYzdQOGtwRXB2RGVtajgwdTlVN19vcFRIRXZVZHhJb0RHTHNTUVlOUTlWbHF1RWlOZ0tUTGM0NWx1Xy01TDRrU2dDUzRDdGdMZ01pRGdJbFM2ZmFyX1NwWFg2eEk2WEplUmlDQW9ZN3BpaDc3OGFFZ0gwUnRDUGUtMDZIakpmWlItSVM3NFVFd0lDQWJsOVBOUlkweDQyQjh2NEV3VzJ6T0FMbEdsNmdGUHQ1NXB0TFBDakNtMDY1MHBwU3pB?oc=5",
+   "fecha": "2026-12-02T20:43:36.000Z",
+   "fuente": "Congreso",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "Obras por impuestos: el gobierno Nacional busca vincular al sector empresarial en la reconstrucción del país",
+   "url": "https://956fm.boyaca.gov.co/obras-por-impuestos-el-gobierno-nacional-busca-vincular-al-sector-empresarial-en-la-reconstruccion-del-pais/",
+   "fecha": "2026-12-02T13:42:42.000Z",
+   "fuente": "Boyacá 95.6 fm",
+   "resumen": "",
+   "imagen": null
+  },
   {
    "titulo": "Gobierno suma a la Red Pro a la reconstrucción y a la meta de crecer 6%, con obras por impuestos como herramienta",
    "url": "https://www.portafolio.co/economia/infraestructura/gobierno-suma-a-la-red-pro-a-la-reconstruccion-y-a-la-meta-de-crecer-6-con-obras-por-impuestos-como-herramienta-507513",
@@ -72,6 +104,14 @@
    "fuente": "La República on MSN",
    "resumen": "La Fundación Ideas para la Paz presentó un estudio que identifica los resultados y desafíos del mecanismo, que ha movilizado cerca de $5 billones ...",
    "imagen": "http://www.bing.com/th?id=ONUT.SuD17qDzqc9nX5doWw5AhQ&pid=News"
+  },
+  {
+   "titulo": "Más de $20 mil millones de Hidroituango se destinarán a la recuperación de viviendas en Colombia",
+   "url": "https://www.laprensaoriente.info/nacional/mas-de-20-mil-millones-de-hidroituango-se-destinaran-a-la-recuperacion-de-viviendas-en-colombia/",
+   "fecha": "2026-12-01T10:41:00.000Z",
+   "fuente": "La Prensa Oriente",
+   "resumen": "El gobernador de Antioquia, Andrés Julián Rendón, anunció que los recursos se canalizarán mediante Obras por Impuestos y harán parte de las acciones de recuperación tras el sismo del 10 de agosto.",
+   "imagen": "http://www.bing.com/th?id=ONUT.aYD_BkSUJWek-xKG2wjaew&pid=News"
   },
   {
    "titulo": "El programa peruano de Obras por Impuestos bate récord con 3.159 millones adjudicados",
@@ -498,6 +538,14 @@
    "imagen": "http://www.bing.com/th?id=ONUT.BLvDP8XmkQD9PfRcz4Aomg&pid=News"
   },
   {
+   "titulo": "Empresarios invierten $126 mil millones en Obras por Impuestos: así se distribuyeron los recursos",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObkdXeVlzdVkzajBkdC1lODBiYktOZUVZb3J3eGpldUlMd1M0UFN5Z21Fa0dxZElIMjlvZjl2bWpYX3RYOFcwN21HRHdTOHhQU3h1WlJJd2FVdmVfTkw3cm0zRV9JUktmV1JZdFhOS0xvdTJxaVR6SlpLR09xbWd4TnVqQ0RIQjZ1M3lMWHBRazlYdnlXUWFPNGtzNXhhcFdyaXdrcC1tdFZPZXBXOWo3bVA3ZkZrRi1OdzBMRGFmMno4T1NYOFBVUnNyc0FMSUJSbHF1c3FaR2szQTg?oc=5",
+   "fecha": "2026-11-06T08:00:00.000Z",
+   "fuente": "Vanguardia",
+   "resumen": "",
+   "imagen": null
+  },
+  {
    "titulo": "Capitanejo tendrá planta de tratamiento de agua potable mediante obras por impuestos",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNm9zWGd0WGpJTXVTc3hfdTkwWVJtRXJTS3FjdWptZDg5SW0xUXhoLW55RDBic0lEUzEwYTdxa0FoZVN2S2YxbWdoZ3hIRXUxZldFMEdaeDNCYWczRU9qRzlsY09vajJERXFMcHU3T3NzYWNscVZWbEZ5SFFnZmR0bWJ5U0g4eHRwR0RpOGtxUjVBQTZndFpSYVlCcWE3c0R5NkRJYzl0bTdaQUIzdG1xRkZvZjJ1cC1zcG9XZ3B5UmJNYVNQWnU4QlYxa09rajB50gHeAUFVX3lxTE5KTVdUNWRwaXN2VjAta0p4RmN6VWYwdW01MldRcXIzSnVHbTM1VHRfbUREaGdodnltY2QzX3NvQ1gybHdScHFldDhhSzhMTGhrMmFsTXJ6RXpuUUpyRmtMaHVJcnA3NHZhSDdkY01RSVlyclJfYnJkOGU1VTJMMi1xeFp1cVdtNmlGNnRPaE5FdGFsRnlIQXR4Y2N2d3ppZkZJODV1dzdydHdfS1RWeHFxZVJmVEtKM3IyODRZcHpUSjFFLWRzMnc5czF0dlhPNDdzdHp5SHBYWG5sTXIwQQ?oc=5",
    "fecha": "2026-11-05T08:00:00.000Z",
@@ -910,54 +958,6 @@
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOLWt6MXhrZTlBZzFaUEZDZ1hIbVBvc3MxSzBnOExIMFMxeXA1NzlnRmN1cDVtSEFKTEtFb0t1S25BTVJMT3lwV0lTR1AtTXM3Z1MxM0JKc1hfc1llREV1bEtvd0ZySng5UW1QQ1ppbUs4Q1E3eVNUYkQtNmJYdmQ5ajVPZHJpVDZ5cHdvcHlvcVQwZzlOR0NYdFlZdEVIeVBOX2NOeTI1dk1HY3pBY2FpeklCSW4ydVFmWDdmaGRkbU0wN3lVQXc5VlBmWHFEU2dIZ2FHT1E2MWZfYkdHNklpTllkdVhMRzVpMHR5S1ZTSUZLdFE?oc=5",
    "fecha": "2026-09-11T07:00:00.000Z",
    "fuente": "MiPutumayo Noticias",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Así son los 10 frentes de inversión de obras por impuestos para atender la reconstrucción | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWViVzhxUUhzc21wR2JuZzl3aGpDd2hXa2NkN2lKUzhSak1naEE3d1I1VzEtZUZSWFZLVUpWNGF3YXVuNmpUb05XRzNVRURGQmwwMDVZSElCME1nRjFlcGNsdTg1ZF9fMkNadFgxUUtPZVp0Z25SRHV1LVhhYkhaMVRVcWo3YjNJZHJleXVEWXZTSEQtWi1UWFRGS1JXUnVDN3hiONIBqgFBVV95cUxPNWo1cUl3LVAyenRyYlpaYlFGR0J3M1UzYlRhOURrX1RuX0kybnpCYmRFaTZfS3ZORFdHMzZNOG5CSXQ5eDhKeXpRRlQzMTlZZEptR1VkRzhHeVAxdDNjMDZBVHBCWEdpY1FMUURNMk91ZHUzWGdlRlVCeXRWTVkwVWdGT2Zza3BGSHNmVVhuMnRVSVFyX3lKOVVWc1g4a2FsXzlGcWF1OHFjUQ?oc=5",
-   "fecha": "2026-09-11T07:00:00.000Z",
-   "fuente": "El Colombiano",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Fenómeno El Niño: Gobierno aprobó más servicios que se ejecutarán vía Obras por Impuestos",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeWluOTdUVENnaThVOVdIUGtWUk9QYkV1c3cyUXBfTDE3Mko3NXlMVEZlRFFNUGtuTkF0T04tX2dxMjlfcGlTYXhkN242dzJvV3ZjbkFOSklFUnMzWGFST1FhZHhXZjBsX3RJdzZnczZTWXRUdlI1cmU0cHNxWmdMN3UtYzNwOC1tQ0kxSUE3ckRMVF9IdUdGeXFqY2lZRk1TRl9GN1JkNlNDSU9NdFEzOWh5SDNIWEpRTE94aVp2R3VGUQ?oc=5",
-   "fecha": "2026-09-11T07:00:00.000Z",
-   "fuente": "Agencia Andina",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Crean mecanismo de obras por impuestos para iniciar reconstrucción tras el terremoto",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1h6Z3lDMDhya0FvbnNSbXJoY2NLU2lPb0JNMHhoM0pUWTVMWTdZT2hXZUc0U1RzQm9tWnJyYXI4MV9xeHZZN1RwTUR4ZURLMkZ0aVBBOXFxeGpBOFN4MzNKV3dQbURUQTJkZlhiak1KZGJDM1F6MF9xRnhMN3hablpKOW1VbHRjcTZteXY1YW1TTTBSR1hDcTk3al9LOVQ5SFNGbFRCSjNnd0YyLTR3UVIyay1LUjdieVdDR1JtWkhGbGM?oc=5",
-   "fecha": "2026-09-10T19:41:02.000Z",
-   "fuente": "Ámbito Jurídico",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Obras por Impuestos se abre a zonas del terremoto: Gobierno crea modalidad especial para la reconstrucción",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaFNSMUQxNnd6TVg0c0Zqclk3ME55eUJHUVl2NHdkWFM1czU1d184d2ZQTkhEb2t3TEhycXBsd09SRGVaXzdOTHlDVmdoTHdZSVRXMDN5VU1QMkdzbkkxdkZBU2lodkhuckRweTIzNjg1UEpoaWJ0ei0tZl9yajFHMTZxUkpsUWxzWEgzU0YzSXE2MUNhSEFIMnJ3eW5rZ1NZeHFJVjRpOGlacXdib1VGV3BrRzBmZ9IBuwFBVV95cUxPOE0wZkhtUHI0bDZEelFUTUdFMmVWUHBieW52cXJ1MjVWQmlOdnpUMWE5Q3ZuR0Zqb1JUZDUzQUNHVkN4NVVxSWdMMndST0pKZTJfREU4U1JWX1dzV1RnTTFqX2ZsX1EwQUFsMjJPWXUyMUNadnBqN3V3Zk1ZWmFFdFhXMk9PV2lkeHZKM01tSVA4RHZqSWEyd1duSGhwSThDVWFONlg4ZmlYMDRob3ViZ0dZX0tpUll0Rll3?oc=5",
-   "fecha": "2026-09-10T07:00:00.000Z",
-   "fuente": "Valora Analitik",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Obras por impuestos para la reconstrucción",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sU3FlNmlkWU5XbnVhNENQV18yaVp5WXpkM0tYTWtpMTlfSTJ2RnkzeTItWFAtWGhveDN3Nlk4dFo4Q0pUMVpXRjRERVRpQjg5dzdOdV9aQVJIcnllSzJtb0tUbDQ1UWw1WVd4LXZpYXlfX2tTMnR4UlBwNkQ?oc=5",
-   "fecha": "2026-09-10T07:00:00.000Z",
-   "fuente": "Crowe",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Obras por impuestos para la reconstrucción por el terremoto",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeDZfdkVjdkpaRVRjNGpaYXhfcEFDOGhVOVUzZHFCXzJ0SWMzM3hoSldOWkJ5TkYxYnBFVVhaM2d4clN2MV91aVZQcDRKYVBNR1FpVmtJR3IwSEp6Q3FSa0tBSktsbnRCTzY0cV9zT05sZDRuTkpwSTZfR2dnYUM4X3U1Mm9UdS1acXVRTlFaclpjZDZSMTRV?oc=5",
-   "fecha": "2026-09-10T07:00:00.000Z",
-   "fuente": "Cuatrecasas",
    "resumen": "",
    "imagen": null
   }
