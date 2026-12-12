@@ -1,6 +1,38 @@
 {
- "actualizado": "2026-12-11T10:50:50.502Z",
+ "actualizado": "2026-12-12T04:02:20.994Z",
  "noticias": [
+  {
+   "titulo": "La Libertad: inauguran centro de salud financiado vía el mecanismo de obras por impuestos",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVkpyRlVudDAxYWM3X2hNZGYzMF9KXy1IMThkSzhWYy12dXN0QlFZWUUxbHVqWlNvTFoxSUlkWGRPVTdFbDJGMG5LVlZKR2c0ckRScXBXT1RNdHkwdDFLd1AzemFYbm82NEFSSjlqVjJmNThPREFkSENkOWVqSFBiemxPSWNTRk8yM0lNUi1UVmxjNjFSV2F5VzFPYVM0QlBpdEhqWXliUm1fQkJURjZhVVFpUDllS2hfbU1DeEtyZw?oc=5",
+   "fecha": "2026-12-12T01:46:13.000Z",
+   "fuente": "Agencia Andina",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "Denisse Miralles detalla avances de Obras por Impuestos Exprés",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWS05M2JPc2l3WjRDNlg3ZjZFcldRaWFleHBUYXFTNjFxSXBUclRxVERwelZKX3NhNXgyMHQzR1dSOEJFWUM5SGhDWnN1MndHVllxdUZzWkVQdUc4cExLalVwOS05Y1ZPY0xGWFdLc1BvMlRqcEtPVkx6OVhOOW5mN0IzMnJDd3lkNTEtbEVsR0g1eXktb0Mw?oc=5",
+   "fecha": "2026-12-11T21:50:21.000Z",
+   "fuente": "Canal N",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "Obras por Impuestos llevó la música a 308 escuelas",
+   "url": "https://www.laprensaoriente.info/region/obras-por-impuestos-llevo-la-musica-a-308-escuelas/",
+   "fecha": "2026-12-11T17:58:00.000Z",
+   "fuente": "La Prensa Oriente",
+   "resumen": "",
+   "imagen": "http://www.bing.com/th?id=ONUT.kkwS4M0xrdBrxgpHbo7Uhg&pid=News"
+  },
+  {
+   "titulo": "Villavicencio fue sede de audiencia sobre obras por impuestos y sustitución de cultivos ilícitos",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGJGRkw0M3BkNmh6UjJqbnFsTFpxaUdyWDU0MTRDLTFQLTJkcjNrVEdxeVl4VEltWDgzbk1mQ2JjNUl0N3l1VFJfajVzZmtDbDhKSzlkSk9qQ1B6Qnc4QWN3NzRTWF9IV2NXV1NtcU1XVHBJMTQ2SkNwY0pqYS1mNFA4VVR5aEpGZHc?oc=5",
+   "fecha": "2026-12-11T16:10:00.000Z",
+   "fuente": "Noticias del Llano",
+   "resumen": "",
+   "imagen": null
+  },
   {
    "titulo": "Obras por Impuestos: una apuesta por la competitividad",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTUFoZmtHRHEyRjI2OUtQb3NTcTQxM2FzMi1IT1lsTldoUEdwSjQ1N3FVckgyWmJUUFhNTGlWN0JobHJseWE3N1N0TExmQTB2ZTNBbEowem9XZTBiOVBhSkgyQl9BZHp2WUFZU2NNTEpybVdMSElzU3F0Nll6eExfMGZNUzF6R3czY0VHekdCZ0Etb0NyeGx6cVM0NzJtTUJCekUyZERZcE0?oc=5",
@@ -926,38 +958,6 @@
    "url": "https://www.msn.com/es-co/noticias/otras/gobierno-activa-obras-por-impuestos-para-acelerar-la-reconstrucci%C3%B3n-de-zonas-afectadas-por-el-terremoto/ar-AA2dVFkO",
    "fecha": "2026-10-09T07:00:00.000Z",
    "fuente": "Portafolio.co",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Obras por Impuestos para la reconstrucción: Gobierno abre Banco de Proyectos por el terremoto",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0g1MTNabng2ZDdOVTZCR2x0YnN3ZGFMdmhWOTFsN2NfNDM0ZkxpS2tDY2duazJZUzFwYUVuUXhBeXhEdXdKWXIybjc5WnI3dTlubVBxNzBaX2hOSWR5TFpoT18zOE1vbzN4ZHlnZzJkbzFValQ3Z3ctOGZaczVlWVZGVnFUQURYbmdLMEd0V0lNUVlodW040gGcAUFVX3lxTE1EVUk2QllvOXRtdU5sQWxyR0JVeV9BMjhvZS1pM1FMNndFQUhpSlFablB3WXo2UWI2enptSE9KeG9QR3lQMmVxTWpSRU5vOUE5anhZUVlDeS1kY3daQU1iN3FobGZYS0NDaFkyaWh0MVVwVVVvWkR4NWd6RWc2ME5GM18zMXR5elhoZWxWSWstZlVlN3lxU09WaElzMQ?oc=5",
-   "fecha": "2026-10-09T07:00:00.000Z",
-   "fuente": "Pulzo",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Obras por Impuestos: la vía que busca el Gobierno para reconstruir viviendas tras el sismo",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeVFxOGhGWGQyaUdQRzVLUmxDWF9pZDF4UGtUMTFPVWdSTHZuT3I5VFk2aTNkRHFjLTlfYXdpVzZDOVR4bmdtNWtwSXg4SUtXSWpYUkhJWUlmQXNNOF9jRERPRHd0VnA4cE9DY19DWEpuOVdOYnhrNFF4V0NXUjhTWGtscldybmQ3SEtMNW8tbnI0aDljQ2p1cFh4ZzF6SVJZUUs0QzVPTnpFS3FPS3lFdnZKQmJwLVpxbzJ5U0g1NVlzV2c2RDBv0gHbAUFVX3lxTFA3UHVCdXhObGw4YmxfWlRzdE5kMjE5Q3FteUdfUFpNNmJvLV94QUd1RmRIaTM2b1VXTU9pTHZuQVVGOXVtZWhvR3ZPV0I4OFQydVMyRmRsemk4eHhERVZUaHdBVlRiX0ZROUZlTzljSGpzcTFSUDd2cENCN3VrSFhFVFVab3p2bWdmeVFQdk9kZS1WWFBYaWFYUTlkMVlHd0N6UG1nbG1vclQxTzBUQ3RoS0hWV3o1SHB0NXRSUDdtOTFDbjlhT1paN1J2bklrSnpBNkU3cy0yd0tHUQ?oc=5",
-   "fecha": "2026-10-06T07:00:00.000Z",
-   "fuente": "El Espectador",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "A través de Obras por Impuestos construirán el Megacolegio Santa Clara, de San Onofre, Sucre",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc2xqcUw5dDdsZHRvLTd6eEhkcDBLMExJSHlMWXhyeDlBZHJWSUNvbFRwV0twZW4wcWRnVmliOGR2elJya3VMdHBNR3dXMWJ2LWhwblBsMHV0VEpidm9JbGozX29kMTl1MmtrNEZrUDBLb3h3UHpneUFaTEhLZkM2ZXFPYjNJeGgzZ3ZCU3kyVVBUWXlsUF9rMFA5NmZGLXY5cnZXMmhUdUFkWWM3MlVlNVBFWTVBMThVR0FVNVNMbFpQMEE0NjVNbHJSSHhvbzY3RGc?oc=5",
-   "fecha": "2026-10-06T07:00:00.000Z",
-   "fuente": "ELHERALDO.CO",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Jaramillo Mora ve en obras por impuestos una vía para agilizar la reconstrucción por el sismo",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQWNYX290R2oyakw4aWFFd1NVY05ZWllRR2NDZEVVUDZRWmhHMkhYTEhCWkZ2QnNKMllreW1Vbzg3Y3Q1LVd1MEJWR0Y5dDFhOVNrNVlDaGE0bkZRQUlIeFE5LVhROGFsOE9OM3VPVWFnZXZDYmdmSnByZ29hajBtQnNHYVNRWlFjQ1NialRjdzFmWldiTERYYlhKMTlWQ0lJT19LWWQ1VHpjSnlUaVpQR0FSS2MweldzRklsakZLemgxUdIBwgFBVV95cUxQLXZURjBUUGloQ05QQW9ZdEZGbV9WT0RwSG5jZV9lTnFYRmRJU2JQdmY0YmhMMW44VWF4d0xUTlhlc1RMd3o4YXB5aFJMWURoenhmTW9zTEJpS00tSjFoVU9zdWRuckpIUWt5VTFrbHVENkhheUlQUHdNU3VQTUFCdy1HSXZ5MmpLTUxNODMzM2RpbG1pODZ5anVaR183TG9semZ4aVFrUkZyMU4zM2kwT2NjaWcwczZBdi1OWHBIYmhJQQ?oc=5",
-   "fecha": "2026-10-05T07:00:00.000Z",
-   "fuente": "LaRepublica.co",
    "resumen": "",
    "imagen": null
   }
