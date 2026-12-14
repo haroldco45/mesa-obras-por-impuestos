@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-13T08:29:48.592Z",
+ "actualizado": "2026-12-14T00:05:28.698Z",
  "noticias": [
+  {
+   "titulo": "Inversión de $8.070 millones lleva instrumentos musicales a 308 sedes educativas de Antioquia",
+   "url": "https://orientese.co/inversion-de-8-070-millones-lleva-instrumentos-musicales-a-308-sedes-educativas-de-antioquia/",
+   "fecha": "2026-12-13T11:55:00.000Z",
+   "fuente": "Orientese.co",
+   "resumen": "La música y las expresiones artísticas tendrán mayor presencia en las aulas de 13 municipios de Antioquia gracias a un proyecto desarrollado mediante el mecanismo de Obras por Impuestos, que benefició ...",
+   "imagen": "http://www.bing.com/th?id=ONUT.uUMYT3BbdU4N49y3eGq4Pw&pid=News"
+  },
+  {
+   "titulo": "VideoSonsón moderniza sus vehículos recolectores de residuos con inversión de $2.139 millones",
+   "url": "https://www.minuto30.com/sonson-moderniza-vehiculos-recolectores-residuos-obras-por-impuestos/463945/",
+   "fecha": "2026-12-13T03:34:00.000Z",
+   "fuente": "Minuto30",
+   "resumen": "Con Obras por Impuestos y el aporte de Zeuss, Aguas del Páramo estrena 17 yardas modelo 2027 que bajarán de 480 a 192 los viajes al relleno sanitario.",
+   "imagen": "http://www.bing.com/th?id=ONUT.3bCbN4QYQG1RkKvZkY6v1A&pid=News"
+  },
   {
    "titulo": "Obras por Impuestos impulsa la renovación del servicio de aseo en el municipio de Sonsón",
    "url": "https://www.laprensaoriente.info/region/paramo/obras-por-impuestos-impulsa-la-renovacion-del-servicio-de-aseo-en-el-municipio-de-sonson/",
@@ -942,22 +958,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLTQ3RHBOeF84QlhpdkE0Wl9QdkdfcUVfWUlMUUlrTmNtdElXTnFSVG5aUmE4V2d3bFI4N0tFemV1ZDhwemozOEpYZkdqUnRoNlFjTFEyNGxPYmVJSm9nYmdHQmRQak9xT2VlU2pPRS1wVTRvUlBjWGp0U2lVcDlYMWdqQmNKODJDdDJrbGJFUnZGY0RBMl9qNm9HTUljNjFYdVBDZk1JRHRhbl8wWGdGY01WVE9vOXNUNVl6UW5fZjdET2xYWWVYTnJRS0ZfTEpndjVPczRWUdIB3AFBVV95cUxNazhoNkh1OHZ2eVh2c2lMUTVDUnBQQTAzLTkzSmFFTGszaE5VMjl3UW5aWW5qQlFNLVRPRGVNSW9VRjJzakR0dk5wWTFvNzd3TGNwS3N2c2dKNXd0WkpvbDJlV0F3LUdnR2ZFQTNEM05XblRiRmtlRm9QUE93V19JR2pfUXF2ekdZODVyaFdqREx6RVNlRVN3UmxXRmpmaEZoT3dCdjE4RGdFamlHWW1HdE9uMXlpSnlXNVY5S05zU3ZLbEJ3UENXbHdvNnpzbGJYa2xVX1hjdmU3Wk9h?oc=5",
    "fecha": "2026-10-15T07:00:00.000Z",
    "fuente": "Valora Analitik",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Manual para la aplicación de obras por impuestos para la reconstrucción",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPekppcThpNU9wdUc5VFp4dndMQTdqVUJ5WnVScHNHTzRZWDQtTjNFZUpQMnM4TEFtOS1SREVGa2hucnRwRks0ZVZReUtOYjFjMzNxSUFEdDV5dTBGNHUtcVpiNF9SLVlfN0UtaWQyTjIyZi1xdG9Dc1ctaTBvWEZnNUdXenpXeV9Sand6aWtsMkVjWUdjcU9yTGJvUHFMODlTcjVWTDJPMnNBZTV1YUNKZXMtS0wtSUsta2NRXzdrVnFUVy1vTHo1SkJtYUtUbU55akNGN25PcXpfX1dGMWd5cg?oc=5",
-   "fecha": "2026-10-14T07:00:00.000Z",
-   "fuente": "Instituto Nacional de Contadores Públicos",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Gobierno pone en marcha mecanismo de obras por impuestos para reconstruir zonas afectadas por terremoto",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRlIyRjhNSjN0M0FUeWpNSFViUWN4aGY1WldsM1ZISWNFRlpjYS1GX2k1a1FMRHhxMnd5TWFqMDgwbzhJaDFBTGpMR2NKR2o0aGpyeGphMTJYZGVmbGR2bzlIdThQVUVNSFQ3eVlrTHM3eG5oNnoteUt0eEhPUkozWWlrWTgyXzgyamphSUhhVFRZNjFqYnp4enczTjFGZ09GdFUxS05ZSzRUUmN6TWNMcjdGNkFtLTdJNC1NVUlsc1pxWHNzYTRSVW8yRlBBazNtaTgtUFRIQ1JfR09PeUhpTW1nTGgxcmNZT0VkN3FuallSSENsMk9lTWRR0gH_AUFVX3lxTE1NNkstYWV5VjEtbUpleVBFTFdSSmt1VGpSVmFhb3M4MUNNaE5BdE1yYUNDY3JmcUdTVEcxQlJrVDNFYW1qbS14UjRzQjFDN3JiZmFDdTdjMzkzTkh6Z2hQY3Y5QlZyeFRBRnNHQ042VlU3N0ZvbjFPQVJfVnFoZHhsdEl6ZVBzV05GYTVLOGdZVDdhcmhHSXZRTURHMGZ1ZmRHVG9peXlGTzZ1VF9Ia1VPcWVjMHdSZTBhaTBFMEphUGc0THp2Zk5ScGhwcV9yUGxpU2RoSzBiOXhsczFpVUZsdGJiaEhwS3hZa1FySjR0ZDdBcWRBejZSSFkxTzlxSQ?oc=5",
-   "fecha": "2026-10-13T07:00:00.000Z",
-   "fuente": "Revista Semana",
    "resumen": "",
    "imagen": null
   }
