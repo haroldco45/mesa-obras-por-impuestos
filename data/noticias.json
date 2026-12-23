@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-23T11:18:32.761Z",
+ "actualizado": "2026-12-23T18:06:40.744Z",
  "noticias": [
+  {
+   "titulo": "SBS plantea cambios a norma de participación de cajas municipales en Obras por Impuestos",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMXduR3pPcTFEdTVpRlV1c0Q4MkIxdFYxSWRHZzMySkZzbDJsRzV5YVlHRmE5UzVvWXlBZmtfRXZUT0tlRTlDWXZjZThpWXoyZHhIMU5YZGFITzNSVzc0WWhzSzlMQWYyb2R1T2p0MkQ3T3BVUTNLOUFVNWFLT1llbjVyeGdqVWQwSEY4bTZ2QmNncE4ydEg0ZHZqU29haEt1RXlRZ1p6cUNYTDJkY1hveFlITWlyQ0c0dXpoY0t3MlpzSWlKTjItQk5BX0E3UWZ6blVENURJVGVWVWc?oc=5",
+   "fecha": "2026-12-23T17:52:50.000Z",
+   "fuente": "notiperú",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "SBS propone nuevas reglas para que cajas municipales ejecuten hasta dos proyectos simultáneos con Obras por Impuestos",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcm1XakZIWVhMSmRRZWZfS0Nrd08tT2x1bVJpRl9qNS1CTE95MElfem9aek5iUXBGU1RsLWJYa0NvMS0xSjQxVUxnTW5ySlBTd2JFN1VlckdId2dEa01sbzd6c0VDby0ySEdvOXVFSHVSYTVvSF9OUXdZR0VlR0xGbUFkRzMxLURZWG8yUUpGXzI1dFQ4WDRBU1Z0VzdYZVozM1dnLXQtYVJYd2ZQS3R5Q2NxcUp6U0NCdE1WR2E0c1E4THZaclpxeGlDWDA5Sl9SWjZlZlBndDBOakUzcTJHNjFB?oc=5",
+   "fecha": "2026-12-23T15:58:30.000Z",
+   "fuente": "Gan@Más",
+   "resumen": "",
+   "imagen": null
+  },
+  {
+   "titulo": "Obras por Impuestos Express permite ejecutar obras de prevención ante El Niño en solo 24 días hábiles",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQW1rbmtQMFdaSTBxTWpKMzJ5UzdycG5NZnVKdVE3bG94al9neTdwLWVqaER1ZDF4MmpudlVEUHhILXk1X0Y1bFdZa0hFaG1MbXFFNExEcGNuS2ctbV9NZEpBYVRqR21LVHl4TFlTNGQyTk5KejZMSkJjTk1xUU1JTkxB?oc=5",
+   "fecha": "2026-12-23T12:18:17.000Z",
+   "fuente": "soltv peru",
+   "resumen": "",
+   "imagen": null
+  },
   {
    "titulo": "Antioquia gestionará recursos de Obras por Impuestos para apoyar a las regiones afectadas por el terremoto en Colombia",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYVVRTVBxN3IySEJlUE00NFY0MXk5X0VvUTBxOWtPMDBONTU4MVVFd041bkRZeVREbjAwLUZqZ1NoMmQtMG95SFdrQ0gtZEJ6VzZYWlVzZVhLVW40TW45aGphejZJWlJ3aUc3NVVPNE96YUxpY2tjd3VKbXFPS2NfZnhSellJRlROZmtFMllxM2FPa3VMWmc2NjByMUV1MEp6X0ZyV3RLbmlRU19yb0tLem1CdDQ0YklydU1kYkdLUkdGcm1HbTF1NW5rZDItcEo2bjQ4dWQyaw?oc=5",
@@ -934,30 +958,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU0o3eWlkaHphMnhuU0hISjczdFdZYUk2TlNCREt3bTk4SjZRMGgtZDcxRC15b3YyNzNDVmNLNWhtc0hsZVFwcGdrcmtWYkxaMjhhVFkta0NTcXNkTGoyQXBxXzM5U0tJUzVMcnVSRkFOR1BXaUh5ZnIzZ1hVd0cwN1lPM3I?oc=5",
    "fecha": "2026-11-12T10:51:34.000Z",
    "fuente": "Vivir en El Poblado",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Notijurídico 128 - MinVivienda reglamentará las Obras por Impuestos y Obras por Regalías para Viviendas de Interés Social Rural y Viviendas de Interés Prioritario Rural",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOLXpleTVMTHRNQXRiN3hpdEE0TUlpUmlYUzNLR2Izbm5yUXFYLThnMEZ0dUp2VktNYkFscGtfbk9feEw4ZEdPRjRwb1dMWkw1VVFUeHQ5WTd3R0JIbWhyUkpUZ05mMWtTU3lFR0tjZ0lnS3lUYXJlNVlMcUx0YUhSdXRhNExSTEJTd2RYR05aQnYtck1iUVl4UUJaMWhsaVAtOWlSZUJrclJqeEQ1cFZ2OEg5VHNkOXRmelNOV0p4LWZMamJhME5iN19yVHdjTXR0TE94cmtHcEE0SVR3OVNjMTBodmh0VW1IbkFZTHpJQllENDg2TnJBZGZXbW00WUZHTFk0XzRXMGd2YU5CTzM2NWhxdEtfUV82a3dnb0Npa3MwWl9jNDVVM1R4OGtnWTNDSHhuMi13VHYydw?oc=5",
-   "fecha": "2026-11-11T23:24:19.000Z",
-   "fuente": "Fenalco",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Con obras por impuestos Alejandría aumenta su desarrollo",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYjhBWk5uMEFjMm1FZjBMbGRST3ZsX00yb05jV1FPRU9fVFZNaDlVMGwzbldCOFpvUG41NlBHWDd1b0IzcGwzVnFhMVN3OUZESEVhWUNoeU9xYmxHQ0NLVlZkcEwwRG9nOTctYmVzUEdyd3lMck9wUHRKRDlMcS1uVFhxa3ZzZlJIdnFxLVFqbUpQMWlQSDFCVjhmaFlWeDBJbHVHY0MtcGlkUQ?oc=5",
-   "fecha": "2026-11-11T19:18:33.000Z",
-   "fuente": "La Prensa Oriente",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Sector logístico propone obras por impuestos para red vial ante El Niño",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHlhZTJZUlAzcXdyRjg4Qi1QUWNVZ3hybl9TX1NGRk1FUGQwcFFQY1dwd1llVzZvOTBNTkRvNDdscXZDUC1DQjZwR1FfRlpGT1V3WmU5NXd2ZS1mcXdScVhXX3B0amx0ZXY1RHFrZmJoTGlwbXY2V1FsX1AwT1dtdnltZVJ3NFEwazFoemEyWUxJYl82ZDVDTlc2aWVhT3ptWkwyV2ZVQXNNYzdLY1E?oc=5",
-   "fecha": "2026-11-11T18:04:06.000Z",
-   "fuente": "Panorama Ecuador",
    "resumen": "",
    "imagen": null
   }
