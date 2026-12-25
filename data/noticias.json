@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T22:39:05.280Z",
+ "actualizado": "2026-12-25T02:58:33.218Z",
  "noticias": [
   {
    "titulo": "Entregan 138 viviendas temporales a damnificados por sismos en Junín mediante Obras por Impuestos",
@@ -8,6 +8,14 @@
    "fuente": "hytimes.pe",
    "resumen": "",
    "imagen": null
+  },
+  {
+   "titulo": "Hidroituango apoyará la construcción de casas de 55 metros cuadrados en el Eje Cafetero y el Valle",
+   "url": "https://caracol.com.co/2026/12/25/hidroituango-apoyara-la-construccion-de-casas-de-55-metros-cuadrados-en-el-eje-cafetero-y-el-valle/",
+   "fecha": "2026-12-24T11:32:00.000Z",
+   "fuente": "Caracol Radio",
+   "resumen": "El dinero será proporcionado por la gobernación como accionista mayoritario de Hidroituango y será mediante la figura de obras por impuestos.",
+   "imagen": "http://www.bing.com/th?id=ONUT.hRyEOkINSNPiozYLZqToBQ&pid=News"
   },
   {
    "titulo": "SBS plantea cambios a norma de participación de cajas municipales en Obras por Impuestos",
@@ -950,14 +958,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHlmdXFoc1Q3SmZCTDhIYlc4cFlRQXFUVDctekRlTUpDYTQxMXVsenNkbjFIcG05RGxnNm5zQ0dwVkhuYURxaVlFYmh3SVozTGZvaWFMbHYxdFhfNDFSaU1yWHgxVGRaMkxObTJjVW1rNmdjOHF5NGR3aGw0dkw0MERnc20yT29Vc09tc01sU0pzSldxd3BUaUdiQlhEQ2dsUThjTk1ONUNQYWhXSFFyNkhULWFoUQ?oc=5",
    "fecha": "2026-11-15T18:37:33.000Z",
    "fuente": "IFM Noticias",
-   "resumen": "",
-   "imagen": null
-  },
-  {
-   "titulo": "Antioquia ejecutará 29 proyectos mediante Obras por Impuestos luego del aval definitivo del Gobierno Nacional",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYVVKbGJFRWRrcXFXWS1XcWlQazFCOFpDZHIxbWh6R3ZuTTBxbHAtQlpTNk9xVlI3V2F0WHlkQU1MUnc5a05paDZFWmx5dXJsNmh5b2wzUmYxMktidXotQmNnTDVIVDJjdHZVTzF1bGdfdDlSa0VCNUpmdEw1NDFBOWxmRHFzTDdOd0R1SmNlYjJiQVN6U2ROVmRhRkVEdkRRNW95ejRwNEFQdmNEUUJPS19PdzJnVG9Mcm1NMFVRcEdiUm5NZ0lSeEh0Slo5eWJQOEpxQWF6N1JoY1B2ODZHLXpYblNxbUhJWkVBUTdrNmZyMC1XTTVr?oc=5",
-   "fecha": "2026-11-13T08:00:00.000Z",
-   "fuente": "Gobernación de Antioquia",
    "resumen": "",
    "imagen": null
   }
