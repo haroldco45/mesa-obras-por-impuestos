@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-25T10:12:25.091Z",
+ "actualizado": "2026-12-25T17:20:29.633Z",
  "noticias": [
+  {
+   "titulo": "Hidroituango destinará $20.000 millones a viviendas para damnificados del terremoto",
+   "url": "https://larazon.co/hidroituango-destinara-20-000-millones-a-viviendas-para-damnificados-del-terremoto/",
+   "fecha": "2026-12-25T06:31:00.000Z",
+   "fuente": "LA RAZON.CO",
+   "resumen": "Los recursos se ejecutarán por la vía de Obras por Impuestos para la Reconstrucción, de acuerdo con el gobernador de Antioquia, Andrés Julián Rendón.",
+   "imagen": "http://www.bing.com/th?id=ONUT.GuxyzOG8dxbT5iszrE6MNg&pid=News"
+  },
   {
    "titulo": "Entregan 138 viviendas temporales a damnificados por sismos en Junín mediante Obras por Impuestos",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMS1RVWNOSm50aFRKODJMekwtcG41cXRrdnhwWTJJOE8tOWRrNzJsa19KU3g3T0lSa2NjZnNnLXFUSnpyT3R6d1pzQWJuUktpWlgzU01VWkZZeXRGOVVVOHlFamdlZ0o2Y0w4T2Y5bFRLUFNNM2E2R0ZHbHFNOENyZGdBdE5saE43WlFFZl9FTDVjNlA3SXJ2M3VMblQtZWNFSEdaYWJ5OFJqNk1hWThMekxNcDA1QVlK?oc=5",
@@ -952,14 +960,6 @@
    "fuente": "El Espectador",
    "resumen": "",
    "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/AFYTGGSP6BDBDOOLKQBJIYAGQM.jpg?resize=1200,630"
-  },
-  {
-   "titulo": "Dos megacolegios en Urabá y el sur de Bolívar: Gobierno y Grupo Argos suman $110.000 millones a través de Obras por Impuestos",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHlmdXFoc1Q3SmZCTDhIYlc4cFlRQXFUVDctekRlTUpDYTQxMXVsenNkbjFIcG05RGxnNm5zQ0dwVkhuYURxaVlFYmh3SVozTGZvaWFMbHYxdFhfNDFSaU1yWHgxVGRaMkxObTJjVW1rNmdjOHF5NGR3aGw0dkw0MERnc20yT29Vc09tc01sU0pzSldxd3BUaUdiQlhEQ2dsUThjTk1ONUNQYWhXSFFyNkhULWFoUQ?oc=5",
-   "fecha": "2026-11-15T18:37:33.000Z",
-   "fuente": "IFM Noticias",
-   "resumen": "",
-   "imagen": null
   }
  ]
 }
