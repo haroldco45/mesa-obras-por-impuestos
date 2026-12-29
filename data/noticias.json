@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-29T12:15:42.461Z",
+ "actualizado": "2026-12-29T20:21:06.142Z",
  "noticias": [
+  {
+   "titulo": "Construcción en Perú crecerá más de 9% en 2026 y alcanzará su mayor expansión desde 2012",
+   "url": "https://www.infobae.com/peru/2026/12/29/construccion-en-peru-crecera-mas-de-9-en-2026-y-alcanzara-su-mayor-expansion-desde-2012/",
+   "fecha": "2026-12-29T11:46:00.000Z",
+   "fuente": "Infobae",
+   "resumen": "El dinamismo del mercado inmobiliario, el aumento de las ventas de viviendas y el avance de las obras por impuestos respaldan los resultados del sector, aunque Capeco advierte sobre dificultades en la ...",
+   "imagen": "http://www.bing.com/th?id=ONUT.PVAV9WPuEpb7VtborPhdIw&pid=News"
+  },
   {
    "titulo": "Antioquia financiará viviendas para damnificados del Valle y Risaralda",
    "url": "https://eltabloide.com.co/antioquia-financiara-viviendas-para-damnificados-del-valle-y-risaralda/",
@@ -952,14 +960,6 @@
    "fuente": "https://stakeholders.com.pe/",
    "resumen": "",
    "imagen": null
-  },
-  {
-   "titulo": "Obras por Impuestos Express: 5 claves para que las empresas evalúen proyectos ante Fenómeno El Niño, ¿hay riesgos?",
-   "url": "https://www.infobae.com/peru/2026/11/17/obras-por-impuestos-express-5-claves-para-que-las-empresas-evaluen-proyectos-ante-fenomeno-el-nino-hay-riesgos/",
-   "fecha": "2026-11-17T09:16:00.000Z",
-   "fuente": "Infobae",
-   "resumen": "¿Quién responde por errores, retrasos y fallas en una obra? El régimen creado para responder ante El Niño 2026-2027 reduce plazos en OxI, pero obliga a las compañías a revisar riesgos técnicos, financ ...",
-   "imagen": "http://www.bing.com/th?id=ONUT.RX_6JpJ2RzEzDeOMT2Rztg&pid=News"
   }
  ]
 }
